@@ -1,0 +1,90 @@
+.categories-page {
+  background: #faf7f2;
+  color: #2b2622;
+  min-height: 100vh;
+}
+
+.categories-hero {
+  text-align: center;
+  padding: clamp(110px, 14vw, 170px) 20px clamp(40px, 6vw, 70px);
+  background: linear-gradient(180deg, #efe6da, #faf7f2);
+}
+
+.categories-hero span {
+  font-size: 0.75rem;
+  letter-spacing: 0.25em;
+  color: #9a7656;
+}
+
+.categories-hero h1 {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  margin: 12px 0;
+}
+
+.categories-hero em {
+  color: #9a7656;
+}
+
+.categories-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 4vw, 32px) 80px;
+}
+
+.categories-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.categories-list button {
+  padding: 12px 24px;
+  border: 1px solid #d8cbbb;
+  border-radius: 999px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.categories-list button:hover {
+  border-color: #9a7656;
+  transform: translateY(-2px);
+}
+
+.categories-list button[aria-pressed="true"] {
+  background: #2b2622;
+  border-color: #2b2622;
+  color: #fff;
+}
+
+.categories-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin: 48px 0 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e4d9cb;
+}
+
+.categories-empty {
+  text-align: center;
+  padding: 60px 0;
+}
+
+@media (max-width: 600px) {
+  .categories-list {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+
+  .categories-list button {
+    flex-shrink: 0;
+    padding: 10px 18px;
+  }
+}

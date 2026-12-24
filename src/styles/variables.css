@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Brand Colors */
+  --color-primary: #9a7656;
+  --color-primary-dark: #80603f;
+  --color-primary-light: #f1e9de;
+
+  /* Background Colors */
+  --color-background: #F7F4EE;
+  --color-surface: #FFFFFF;
+  --color-surface-soft: #efe6da;
+
+  /* Text Colors */
+  --color-text: #2b2622;
+  --color-text-secondary: #776d64;
+  --color-text-light: #a89d92;
+
+  /* Borders */
+  --color-border: #e9e1d6;
+
+  /* Status Colors */
+  --color-success: #52745B;
+  --color-error: #B85C50;
+
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-arabic: 'IBM Plex Sans Arabic', sans-serif;
+
+  /* Layout */
+  --container-width: 1240px;
+  --header-height: 82px;
+
+  /* Spacing */
+  --section-spacing: 100px;
+
+  /* Border Radius */
+  --radius-small: 6px;
+  --radius-medium: 12px;
+  --radius-large: 20px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-soft: 0 4px 20px rgba(43, 38, 34, 0.06);
+  --shadow-medium: 0 8px 30px rgba(43, 38, 34, 0.10);
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+}

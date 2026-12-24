@@ -1,0 +1,42 @@
+
+body {
+  background: var(--color-background);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.container {
+  width: min(100% - 48px, var(--container-width));
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: var(--section-spacing);
+}
+
+button,
+a,
+input,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: var(--color-primary-light);
+  color: var(--color-text);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  :root {
+    --section-spacing: 64px;
+    --header-height: 70px;
+  }
+
+  .container {
+    width: min(100% - 32px, var(--container-width));
+  }
+}

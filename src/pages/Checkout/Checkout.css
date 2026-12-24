@@ -1,0 +1,21 @@
+.checkout-page { max-width: 1000px; margin: 0 auto; padding: 130px 20px 70px; color: #2b2622; }
+.checkout-layout { display: grid; grid-template-columns: 3fr 2fr; gap: 24px; margin-top: 24px; align-items: start; }
+.checkout-card { display: flex; flex-direction: column; gap: 16px; padding: 24px; background: #fff; border: 1px solid #e9e1d6; border-radius: 18px; }
+.checkout-card label { display: flex; flex-direction: column; gap: 6px; }
+.checkout-card label span { display: flex; align-items: center; gap: 8px; }
+.checkout-card input, .checkout-card textarea { width: 100%; box-sizing: border-box; padding: 12px; border: 1px solid #d8cbbb; border-radius: 10px; font: inherit; }
+.checkout-line { display: flex; justify-content: space-between; gap: 16px; }
+
+.checkout-button {
+  display: inline-flex; justify-content: center; align-items: center; gap: 10px;
+  padding: 14px 30px; border: 0; border-radius: 999px;
+  background: #2b2622; color: #fff; font: inherit; cursor: pointer; transition: 0.2s;
+}
+.checkout-button:hover { background: #1f8f55; color: #fff; transform: translateY(-2px); }
+.checkout-button:active { transform: scale(0.96); }
+
+.checkout-done { display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; }
+.checkout-check { display: grid; place-items: center; width: 90px; height: 90px; border-radius: 50%; background: #4f7a5a; color: #fff; animation: pop 0.6s ease; }
+@keyframes pop { 0% { transform: scale(0); } 70% { transform: scale(1.2); } 100% { transform: scale(1); } }
+
+@media (max-width: 750px) { .checkout-layout { grid-template-columns: 1fr; } }

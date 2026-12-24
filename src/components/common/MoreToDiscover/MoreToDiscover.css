@@ -1,0 +1,114 @@
+.more-discover-section {
+  padding: 105px 24px;
+  background-color: var(--color-background, #F7F4EE);
+}
+
+.more-discover-container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.more-discover-heading {
+  max-width: 650px;
+  margin: 0 auto 50px;
+  text-align: center;
+}
+
+.more-discover-eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--color-primary, #9a7656);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.more-discover-heading h2 {
+  margin: 0;
+  color: var(--color-text, #2b2622);
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.more-discover-heading h2 span {
+  color: var(--color-primary, #9a7656);
+  font-style: italic;
+}
+
+.more-discover-heading p {
+  max-width: 570px;
+  margin: 18px auto 0;
+  color: var(--color-text-secondary, #776d64);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.more-discover-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .more-discover-section {
+    padding: 85px 22px;
+  }
+
+  .more-discover-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .more-discover-grid > :last-child {
+    grid-column: 1 / -1;
+    max-width: calc(50% - 11px);
+    width: 100%;
+    justify-self: center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .more-discover-section {
+    padding: 70px 18px;
+  }
+
+  .more-discover-heading {
+    margin-bottom: 35px;
+  }
+
+  .more-discover-heading h2 {
+    font-size: 35px;
+  }
+
+  .more-discover-heading p {
+    font-size: 13px;
+  }
+
+  .more-discover-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .more-discover-grid > :last-child {
+    grid-column: auto;
+    max-width: none;
+  }
+}
+
+@media (max-width: 360px) {
+  .more-discover-section {
+    padding-right: 14px;
+    padding-left: 14px;
+  }
+
+  .more-discover-heading h2 {
+    font-size: 31px;
+  }
+}
